@@ -18,8 +18,9 @@ npm start
 cd frontend
 npm install
 ng serve
+```
 
 ### Stripe Webhook en local
 ```bash
 stripe listen --forward-to localhost:4004/api/stripe/webhook
-
+```
