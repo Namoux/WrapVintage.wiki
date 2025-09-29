@@ -3,14 +3,14 @@
 
 ### Prérequis
 - Node.js
-- Angular CLI
-- MariaDB
+- Angular CLI (npm install -g @angular/cli)
+- MariaDB 
 
 ### Backend
 ```bash
 cd backend
 npm install
-npm start
+npm start 
 ```
 
 ### Frontend
@@ -18,4 +18,8 @@ npm start
 cd frontend
 npm install
 ng serve
+
+### Stripe Webhook en local
+```bash
+stripe listen --forward-to localhost:4004/api/stripe/webhook
 
