@@ -2,7 +2,7 @@
 ## ⚙️ Installation du projet
 
 ### Prérequis
-- Node.js
+- Node.js (sudo apt install nodejs npm)
 - Angular CLI (npm install -g @angular/cli)
 - MariaDB 
 
